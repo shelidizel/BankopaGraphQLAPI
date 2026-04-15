@@ -1,0 +1,56 @@
+﻿@model Bankopa.Models.TransType
+
+@{
+    ViewData["Title"] = "Trans Type - Edit";
+}
+
+<h4>Trans Type - Edit</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+
+        <form asp-action="Edit">
+
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="TransTypeID" />
+
+            <div class="form-group">
+                <label asp-for="TransTypeName" class="control-label"></label>
+                <input asp-for="TransTypeName" class="form-control" />
+                <span asp-validation-for="TransTypeName" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Description" class="control-label"></label>
+                <textarea asp-for="Description" class="form-control" rows="3"></textarea>
+                <span asp-validation-for="Description" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Abbr" class="control-label"></label>
+                <input asp-for="Abbr" class="form-control" />
+                <span asp-validation-for="Abbr" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="DrCr" class="control-label">Dr Cr:</label>
+                <select asp-for="DrCrID" class="form-control" asp-items="ViewBag.DrCrList"></select>
+                <span asp-validation-for="DrCrID" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="myGuid" class="control-label"></label>
+                <input asp-for="myGuid" class="form-control" />
+                <span asp-validation-for="myGuid" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="LastUpdated" class="control-label"></label>
+                <input asp-for="LastUpdated" class="form-control" />
+                <span asp-validation-for="LastUpdated" class="text-danger"></span>
+            </div>
+
+            <div class="form-group btn-group">
+                <input type="submit" value="Update" class="btn btn-primary" />
+                <a class="btn btn-secondary" asp-action="index"
+                   asp-route-pg="@TempData.Peek("CurrentPage")">Back</a>
+            </div>
+
+        </form>
+    </div>
+</div>

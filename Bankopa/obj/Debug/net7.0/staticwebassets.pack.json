@@ -1,0 +1,265 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\Reports\\FirstReport.rdlc",
+      "PackagePath": "staticwebassets\\Reports\\FirstReport.rdlc"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\Reports\\JournalListReport.rdlc",
+      "PackagePath": "staticwebassets\\Reports\\JournalListReport.rdlc"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\images\\150cb2e5-f0da-45e5-9f3d-befe4809a400_Chane.jpg",
+      "PackagePath": "staticwebassets\\images\\150cb2e5-f0da-45e5-9f3d-befe4809a400_Chane.jpg"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\images\\390ef5f7-5241-401b-9381-a4cc50de91a4_CheckedShirt.jpg",
+      "PackagePath": "staticwebassets\\images\\390ef5f7-5241-401b-9381-a4cc50de91a4_CheckedShirt.jpg"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\images\\8fb9d234-0d1f-469f-909c-46e6ad7a9d8e_BlackShirt.jpg",
+      "PackagePath": "staticwebassets\\images\\8fb9d234-0d1f-469f-909c-46e6ad7a9d8e_BlackShirt.jpg"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\images\\9a0b8232-2f54-438d-b033-efefbe8462ca_captaincool.jpg",
+      "PackagePath": "staticwebassets\\images\\9a0b8232-2f54-438d-b033-efefbe8462ca_captaincool.jpg"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\images\\Bankopa\\MamboSoftwareLogo.jpg",
+      "PackagePath": "staticwebassets\\images\\Bankopa\\MamboSoftwareLogo.jpg"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\images\\Bankopa\\SoftwareLogo.ico",
+      "PackagePath": "staticwebassets\\images\\Bankopa\\SoftwareLogo.ico"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\images\\Bankopa\\The Next Big Thing.fw.png",
+      "PackagePath": "staticwebassets\\images\\Bankopa\\The Next Big Thing.fw.png"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\images\\Bankopa\\placeholder.png",
+      "PackagePath": "staticwebassets\\images\\Bankopa\\placeholder.png"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\images\\a2b43ce4-97a8-47f2-85a1-bd12c5e8e167_CheckedShirt.jpg",
+      "PackagePath": "staticwebassets\\images\\a2b43ce4-97a8-47f2-85a1-bd12c5e8e167_CheckedShirt.jpg"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\images\\abaa7af4-14a1-44df-a292-090fd073578a_BlackShirt.jpg",
+      "PackagePath": "staticwebassets\\images\\abaa7af4-14a1-44df-a292-090fd073578a_BlackShirt.jpg"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\images\\d65d6f86-1711-42a0-82b2-9778644637fc_KingKohli.jpg",
+      "PackagePath": "staticwebassets\\images\\d65d6f86-1711-42a0-82b2-9778644637fc_KingKohli.jpg"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\images\\d705b5a2-90d8-4cbb-881e-cf984d1728f2_DarkGray.png",
+      "PackagePath": "staticwebassets\\images\\d705b5a2-90d8-4cbb-881e-cf984d1728f2_DarkGray.png"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\images\\dc419220-455a-44c2-b7bf-10c9a78e7b1a_BlackShirt.jpg",
+      "PackagePath": "staticwebassets\\images\\dc419220-455a-44c2-b7bf-10c9a78e7b1a_BlackShirt.jpg"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\images\\dceb0031-b0a5-4175-8cbb-84df55d66d10_BlackShirt.jpg",
+      "PackagePath": "staticwebassets\\images\\dceb0031-b0a5-4175-8cbb-84df55d66d10_BlackShirt.jpg"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\images\\dcfabe13-2884-4b82-b573-5f3666480045_Chane.jpg",
+      "PackagePath": "staticwebassets\\images\\dcfabe13-2884-4b82-b573-5f3666480045_Chane.jpg"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\images\\dfdcaab0-452c-4951-bd4b-240944c97d82_CheckedShirt.jpg",
+      "PackagePath": "staticwebassets\\images\\dfdcaab0-452c-4951-bd4b-240944c97d82_CheckedShirt.jpg"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\images\\e5304344-f9ed-4e67-8f83-b2b7056f1dcb_BlackShirt.jpg",
+      "PackagePath": "staticwebassets\\images\\e5304344-f9ed-4e67-8f83-b2b7056f1dcb_BlackShirt.jpg"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\images\\ff74a651-48fa-402a-acbb-0fbfcb21f0ba_noimage.png",
+      "PackagePath": "staticwebassets\\images\\ff74a651-48fa-402a-acbb-0fbfcb21f0ba_noimage.png"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\images\\noimage.png",
+      "PackagePath": "staticwebassets\\images\\noimage.png"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\images\\shoppingcart.png",
+      "PackagePath": "staticwebassets\\images\\shoppingcart.png"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\js\\CanvasScript.js",
+      "PackagePath": "staticwebassets\\js\\CanvasScript.js"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\js\\GraphScript.js",
+      "PackagePath": "staticwebassets\\js\\GraphScript.js"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "D:\\02.Projects\\03.Web\\00.VisualStudio\\00.Bankopa\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "obj\\Debug\\net7.0\\staticwebassets\\msbuild.Bankopa.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net7.0\\staticwebassets\\msbuild.Bankopa.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net7.0\\staticwebassets\\msbuild.build.Bankopa.props",
+      "PackagePath": "build\\Bankopa.props"
+    },
+    {
+      "Id": "obj\\Debug\\net7.0\\staticwebassets\\msbuild.buildMultiTargeting.Bankopa.props",
+      "PackagePath": "buildMultiTargeting\\Bankopa.props"
+    },
+    {
+      "Id": "obj\\Debug\\net7.0\\staticwebassets\\msbuild.buildTransitive.Bankopa.props",
+      "PackagePath": "buildTransitive\\Bankopa.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

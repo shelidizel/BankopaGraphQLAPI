@@ -1,0 +1,116 @@
+﻿@model Bankopa.Models.TransType
+
+@{
+    ViewData["Title"] = "Trans Type - Create";
+}
+
+<h4>Trans Type - Create</h4>
+<hr />
+
+<div class="row">
+
+@*    <div class="col-md-4">
+*@
+        <form asp-action="Create">
+
+            <div class="row col-12">
+
+            <div class="row col-11 ml-2">
+
+        <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+            <div class="form-group">
+                <label asp-for="TransTypeName" class="control-label">Trans Type Name:</label>
+                <input asp-for="TransTypeName" class="form-control" />
+                <span asp-validation-for="TransTypeName" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Description" class="control-label">Description:</label>
+                <textarea asp-for="Description" class="form-control" rows="3"></textarea>
+                <span asp-validation-for="Description" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Abbr" class="control-label">Abbr:</label>
+                <input asp-for="Abbr" class="form-control" />
+                <span asp-validation-for="Abbr" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="DrCrID" class="control-label">DrCr:</label>
+                <select asp-for="DrCrID" class="form-control" asp-items="ViewBag.DrCrList"></select>
+                <span asp-validation-for="DrCrID" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="myGuid" class="control-label">myGuid:</label>
+                <input asp-for="myGuid" class="form-control" />
+                <span asp-validation-for="myGuid" class="text-danger"></span>
+            </div>
+            <div class="form-group col-md-12">
+                <label asp-for="LastUpdated" class="control-label">Last Updated:</label>
+                <input asp-for="LastUpdated" class="form-control" />
+                <span asp-validation-for="LastUpdated" class="text-danger"></span>
+            </div>
+
+            <div class="form-group col-12">
+                @Html.LabelFor(model => model.LastUpdated, htmlAttributes: new { @class = "control-label col-md-10" })
+                <div class="col-md-10">
+                    @Html.Editor("LastUpdated", DateTime.Now.ToShortDateString(), new { htmlAttributes = new { @class = "form-control input-datepicker", @placeholder = "dd/mm/yyyy" } })
+                    @Html.ValidationMessageFor(model => model.LastUpdated, "", new { @class = "text-danger" })
+                </div>
+            </div>
+
+            <div class="form-group col-12">
+                </div>
+
+
+            <div class="form-group col-2 ">
+                <label asp-for="LastUpdated" class="control-label">One:</label>
+            </div>
+            <div class="form-group col-3 ">
+                <input id="LastUpdated" asp-for="LastUpdated" class="form-control" value="1.0000" />
+                <span asp-validation-for="LastUpdated" class="text-danger"></span>
+            </div>
+
+            <div class="form-group col-2">
+                <label asp-for="LastUpdated" class="control-label">Two:</label>
+            </div>
+            <div class="form-group col-3">
+                <input asp-for="LastUpdated" class="form-control" />
+                <span asp-validation-for="LastUpdated" class="text-danger"></span>
+            </div>
+
+                <div class="form-group col-2">
+                </div>
+
+                <div class="form-group col-2 ">
+                    <label asp-for="LastUpdated" class="control-label">Three:</label>
+                </div>
+                <div class="form-group col-3 ">
+                    <input id="LastUpdated" asp-for="LastUpdated" class="form-control" value="1.0000" />
+                    <span asp-validation-for="LastUpdated" class="text-danger"></span>
+                </div>
+
+                <div class="form-group col-2">
+                    <label asp-for="LastUpdated" class="control-label">Four:</label>
+                </div>
+                <div class="form-group col-3">
+                    <input asp-for="LastUpdated" class="form-control" />
+                    <span asp-validation-for="LastUpdated" class="text-danger"></span>
+                </div>
+
+                </div>
+            </div>
+
+
+
+            <div class="form-group btn-group">
+                <input type="submit" value="Create" class="btn btn-primary" />
+                <a class="btn btn-secondary" asp-action="index"
+                   asp-route-pg="@TempData.Peek("CurrentPage")">Back</a>
+            </div>
+
+
+        </form>
+@*    </div>
+*@</div>

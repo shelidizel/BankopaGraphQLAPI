@@ -1,0 +1,115 @@
+﻿@model IEnumerable<Bankopa.Models.Journal>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+
+
+            <th>
+                @Html.DisplayNameFor(model => model.PoNumber)
+            </th>
+            
+            <th>
+                @Html.DisplayNameFor(model => model.PoDate)
+            </th>
+            
+            <th>
+                @Html.DisplayNameFor(model => model.Supplier)
+            </th>
+
+            <th>
+                @Html.DisplayNameFor(model => model.POCurrency)
+            </th>
+            
+            <th>
+                @Html.DisplayNameFor(model => model.ExchangeRate)
+            </th>
+            
+            <th>
+                @Html.DisplayNameFor(model => model.DiscountPercent)
+            </th>
+            
+            <th>
+                @Html.DisplayNameFor(model => model.QuotationNo)
+            </th>
+            
+            <th>
+                @Html.DisplayNameFor(model => model.QuotationDate)
+            </th>
+
+            <th>
+                @Html.DisplayNameFor(model => model.Remarks)
+            </th>
+            
+            <th></th>
+
+        </tr>
+
+    </thead>
+
+    <tbody>
+
+        @foreach (var item in Model)
+        {
+            <tr>
+
+                <td>
+                    @Html.DisplayFor(modelItem => item.PoNumber)
+                </td>
+
+                @* 1. Date Formatting & Null Check: PoDate *@
+                <td>
+                    @(item.PoDate.HasValue? item.PoDate.Value.ToString("yyyy-MM-dd") : "-")
+                </td>
+
+                <td>
+                    @Html.DisplayFor(modelItem => item.Supplier.Name)
+                </td>
+
+                <td>
+                    @Html.DisplayFor(modelItem => item.POCurrency.Name)
+                </td>
+
+                @* 2. Number Formatting (2 Decimal Places): ExchangeRate *@
+                <td>
+                    @Html.DisplayFor(modelItem => item.ExchangeRate)
+                </td>
+
+                @* 3. Number Formatting (Percentage): DiscountPercent *@
+                <td>
+                    @Html.DisplayFor(modelItem => item.DiscountPercent)
+                </td>
+
+                <td>
+                    @Html.DisplayFor(modelItem => item.QuotationNo)
+                </td>
+
+                @* 4. Date Formatting & Null Check: QuotationDate *@
+                <td>
+                    @(item.QuotationDate.HasValue? item.QuotationDate.Value.ToString("yyyy-MM-dd") : "-")
+                </td>
+
+                <td>
+                    @Html.DisplayFor(modelItem => item.Remarks)
+                </td>
+
+                <td>
+                    <a asp-action="Edit" asp-route-id="@item.Id">Edit</a> |
+                    <a asp-action="Details" asp-route-id="@item.Id">Details</a> |
+                    <a asp-action="Delete" asp-route-id="@item.Id">Delete</a>
+                </td>
+
+
+            </tr>
+        }
+    </tbody>
+</table>

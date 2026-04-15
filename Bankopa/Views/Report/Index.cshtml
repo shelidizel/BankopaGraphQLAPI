@@ -1,0 +1,59 @@
+﻿
+@{
+    ViewData["Title"] = "Index";
+}
+
+@*<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Bankopa</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+*@
+<h1>Index</h1>
+@{
+    string menuTextColor = "text-grey";
+}
+
+<div class="text-center">
+    <h1 class="display-4">RDLC Reports</h1>
+    <div>
+        <a href="../home/print" target="_blank" class="btn btn-primary">Print PDF</a>
+        <a href="../home/export" target="_blank" class="btn btn-secondary">Export Excel</a>
+
+        <a class="nav-link @menuTextColor" asp-area="" asp-controller="Report" asp-action="Print("pdf")>First Report</a>
+
+        <a asp-action="Print" asp-route-id="0" asp-controller="Report">
+            <span class="btn btn-sm btn-outline-dark">
+                PDF
+                <i class="fa fa-eye" aria-hidden="true"></i>
+            </span>
+        </a>
+
+        <a asp-action="Print" asp-route-id="1" asp-controller="Report">
+            <span class="btn btn-primary">
+                Excel 97
+                <i class="fa fa-eye" aria-hidden="true"></i>
+            </span>
+        </a>
+
+        <a asp-action="Print" asp-route-id="2" asp-controller="Report">
+            <span class="btn btn-primary">
+                Excel 97+
+                <i class="fa fa-eye" aria-hidden="true"></i>
+            </span>
+        </a>
+
+        <a asp-action="Print" asp-route-id="3" asp-controller="Report">
+            <span class="btn btn-primary">
+                Word
+                <i class="fa fa-eye" aria-hidden="true"></i>
+            </span>
+        </a>
+
+    </div>
+</div>
+
+

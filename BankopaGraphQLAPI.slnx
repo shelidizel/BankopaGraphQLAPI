@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+  </Folder>
+  <Project Path="Bankopa/Bankopa.csproj" />
+  <Project Path="BankopaGraphQL/BankopaGraphQL.csproj" />
+</Solution>

@@ -1,0 +1,183 @@
+﻿
+@{
+    ViewData["Title"] = "View";
+}
+
+<h1>View</h1>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap tutorial for begineers</title>
+    <link href="bootstrap/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <br />
+
+     <div class="panel panel-default">
+    <div class="panel-heading">
+        <h3 class="panel-title">Panel Heading</h3>
+    </div>
+    <div class="panel-body">
+        Panel Body Content
+    </div>
+
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Id</th>
+                <th>First Name</th>
+                <th>Last Name</th>
+                <th>Email</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Mary</td>
+                <td>Kay</td>
+                <td>markay@email.com</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>John</td>
+                <td>Underwood</td>
+                <td>johnunderwood@email.com</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Sam</td>
+                <td>Macintosh</td>
+                <td>sammacintosh@mail.com</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="panel-footer">
+        Panel Footer
+    </div>
+</div>
+
+    <br />
+    <div class="container">
+        <div class="row">
+            <div class="col-xs-6">
+
+                <div class="well">
+                    <button class="btn btn-primary" id="btnExpandAll">
+                        Expand All
+                    </button>
+                    <button class="btn btn-primary" id="btnCollapseAll">
+                        Collapse All
+                    </button>
+                </div>
+
+                <div id="accordion" class="panel-group">
+                    <div class="panel panel-primary">
+                        <div class="panel-heading">
+                            <h4 class="panel-title">
+                                <a href="#panelBodyOne" data-toggle="collapse"
+                                   data-parent="#accordion">
+                                    <span class="glyphicon glyphicon-minus-sign"></span>
+                                    Desert
+                                </a>
+                            </h4>
+                        </div>
+                        <div id="panelBodyOne" class="panel-collapse collapse in">
+                            <div class="panel-body">
+                                <img class="img-responsive" src="Images/Desert.jpg"
+                                     alt="desert" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="panel panel-primary">
+                        <div class="panel-heading">
+                            <h4 class="panel-title">
+                                <a href="#panelBodyTwo" data-toggle="collapse"
+                                   data-parent="#accordion">
+                                    <span class="glyphicon glyphicon-plus-sign"></span>
+                                    Penguins
+                                </a>
+                            </h4>
+                        </div>
+                        <div id="panelBodyTwo" class="panel-collapse collapse">
+                            <div class="panel-body">
+                                <img class="img-responsive" src="Images/Penguins.jpg"
+                                     alt="penguins" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="panel panel-primary">
+                        <div class="panel-heading">
+                            <h4 class="panel-title">
+                                <a href="#panelBodyThree" data-toggle="collapse"
+                                   data-parent="#accordion">
+                                    <span class="glyphicon glyphicon-plus-sign"></span>
+                                    Jellyfish
+                                </a>
+                            </h4>
+                        </div>
+                        <div id="panelBodyThree" class="panel-collapse collapse">
+                            <div class="panel-body">
+                                <img class="img-responsive" src="Images/Jellyfish.jpg"
+                                     alt="jellyfish" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js">
+    </script>
+    <script src="bootstrap/js/bootstrap.min.js"></script>
+
+    <script type="text/javascript">
+        $('.collapse').on('shown.bs.collapse', function () {
+            $(this).parent().find('.glyphicon-plus-sign')
+                .removeClass('glyphicon-plus-sign')
+                .addClass('glyphicon-minus-sign');
+        }).on('hidden.bs.collapse', function () {
+            $(this).parent().find(".glyphicon-minus-sign")
+                .removeClass("glyphicon-minus-sign")
+                .addClass("glyphicon-plus-sign");
+        });
+
+        $('#btnExpandAll').click(function () {
+            $('.panel-collapse.collapse').collapse('show');
+        });
+
+        $('#btnCollapseAll').click(function () {
+            $('.panel-collapse.collapse.in').collapse('hide');
+        });
+    </script>
+</body>
+</html>
+
+If you want plus and minus icons instead of UP and DOWN arrows, replace the <span>
+    elements with glyphicon-minus-sign and glyphicon-plus-sign
+
+    <span class="glyphicon glyphicon-minus-sign"></span>
+    <span class="glyphicon glyphicon-plus-sign"></span>
+
+    We also need to change the jQuery code as shown below
+
+    <script type="text/javascript">
+        $(document).ready(function () {
+            $('.collapse').on('shown.bs.collapse', function () {
+                $(this).parent().find('.glyphicon-plus-sign')
+                    .removeClass('glyphicon-plus-sign')
+                    .addClass('glyphicon-minus-sign');
+            }).on('hidden.bs.collapse', function () {
+                $(this).parent().find(".glyphicon-minus-sign")
+                    .removeClass("glyphicon-minus-sign")
+                    .addClass("glyphicon-plus-sign");
+            });
+        });
+    </script>
+

@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "Bankopa.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\Bankopa_api\\Bankopa_api.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
