@@ -1171,26 +1171,26 @@ namespace Bankopa.Controllers
         /// <param name="row"></param>
         /// <returns></returns>
         [HttpPost]
-        public async Task<IActionResult> DeleteConfirmed(int Id)
+        public async Task<IActionResult> DeleteConfirmed(Journal journal)
         {
             Debug.WriteLine("====");
+            Debug.WriteLine(journal.Id);
             try
             {
-                var client = _httpClient.CreateClient();
 
-                var response = await client.DeleteAsync("https://localhost:7053/journal/" + Id.ToString());
 
-                if (response.IsSuccessStatusCode)
-                {
+                var response = await _graphQlService.deleteJournal(journal);
+
+             
                     return RedirectToAction(nameof(Index));
-                }
+           
             }
             catch
             {
-                return RedirectToAction("Delete", new { id = Id });
+                return RedirectToAction("Delete", new { journal = journal });
             }
 
-            return RedirectToAction("Delete", new { id = Id });
+        
         }
 
     }

@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Bankopa")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1ec883d5c9f17614a06674ec29c6ff9e915ff79d")]
 [assembly: System.Reflection.AssemblyProductAttribute("Bankopa")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Bankopa")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

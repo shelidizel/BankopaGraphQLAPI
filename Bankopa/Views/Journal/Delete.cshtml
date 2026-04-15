@@ -4,209 +4,434 @@
     ViewData["Title"] = "Delete";
 }
 
-<div class="card">
 
-    <div class="card-header bg-danger text-uppercase text-white text-center mb-2 pt-0" style="height:25px;">
-        <h6>Purchase Order - Delete </h6>
+
+<div class="col-11 mx-auto p-0">
+    <div class="card">
+        <div class="card-header bg-error text-uppercase text-white text-center" style="height:40px;">
+            <h5>Delete Journal</h5>
+        </div>
+        <div class="card-body">
+            <div class="row">
+                <div class="col-md-12">
+                    <form asp-action="DeleteConfirmed" id="MyForm">
+                        <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+                        <input hidden asp-for="Id" class="form-control" />
+
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="PoNumber" class="form-label"></label>
+                                <input asp-for="PoNumber" class="form-control" />
+                                <span asp-validation-for="PoNumber" class="text-danger"></span>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="PoDate" class="form-label"></label>
+                                <input asp-for="PoDate" class="form-control" />
+                                <span asp-validation-for="PoDate" class="text-danger"></span>
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-4 mb-3">
+                                <label asp-for="SupplierId" class="form-label"></label>
+                                <select asp-for="SupplierId" class="form-control" asp-items="ViewBag.SupplierList"></select>
+                                <span asp-validation-for="SupplierId" class="text-danger"></span>
+                            </div>
+                            <div class="col-md-4 mb-3">
+                                <label asp-for="BaseCurrencyId" class="form-label"></label>
+                                <select asp-for="BaseCurrencyId" class="form-control" asp-items="ViewBag.CurrencyList"></select>
+                                <span asp-validation-for="BaseCurrencyId" class="text-danger"></span>
+
+                            </div>
+                            <div class="col-md-4 mb-3">
+                                <label asp-for="PoCurrencyId" class="form-label"></label>
+                                <select asp-for="PoCurrencyId" class="form-control" asp-items="ViewBag.CurrencyList"></select>
+                                <span asp-validation-for="PoCurrencyId" class="text-danger"></span>
+
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-4 mb-3">
+                                <label asp-for="AccountId" class="form-label"></label>
+                                <select asp-for="AccountId" class="form-control" asp-items="ViewBag.AccountList"></select>
+                                <span asp-validation-for="AccountId" class="text-danger"></span>
+
+                            </div>
+                            <div class="col-md-4 mb-3">
+                                <label asp-for="ExchangeRate" class="form-label"></label>
+                                <input asp-for="ExchangeRate" class="form-control" />
+                                <span asp-validation-for="ExchangeRate" class="text-danger"></span>
+                            </div>
+                            <div class="col-md-4 mb-3">
+                                <label asp-for="DiscountPercent" class="form-label"></label>
+                                <input asp-for="DiscountPercent" class="form-control" />
+                                <span asp-validation-for="DiscountPercent" class="text-danger"></span>
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="QuotationNo" class="form-label"></label>
+                                <input asp-for="QuotationNo" class="form-control" />
+                                <span asp-validation-for="QuotationNo" class="text-danger"></span>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <div>
+                                    <label asp-for="TransTypeId" class="control-label">Trans Type:</label>
+                                </div>
+
+                                <div>
+                                    <select asp-for="TransTypeId" class="form-control" asp-items="ViewBag.TransTypeList"></select>
+                                    <span asp-validation-for="TransTypeId" class="text-danger"></span>
+                                </div>
+                            </div>
+                            @* <div class="col-md-6 mb-3">
+                                <label asp-for="QuotationDate" class="form-label"></label>
+                                <input asp-for="QuotationDate" type="date" class="form-control" />
+                                <span asp-validation-for="QuotationDate" class="text-danger"></span>
+                            </div> *@
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="PaymentTerms" class="form-label"></label>
+                            <input asp-for="PaymentTerms" class="form-control" />
+                            <span asp-validation-for="PaymentTerms" class="text-danger"></span>
+                        </div>
+                        <div class="mb-3">
+                            <label asp-for="Remarks" class="form-label"></label>
+                            <input asp-for="Remarks" class="form-control" />
+                            <span asp-validation-for="Remarks" class="text-danger"></span>
+                        </div>
+
+                        @* <div class="tab">
+                            <button type="button" class="tablinks" onclick="openTab(this, 'JournalBS')">Journal BS</button>
+                            <button type="button" class="tablinks" onclick="openTab(this, 'JournalPL')">Journal PL</button>
+                        </div> *@
+
+
+
+                        <div id="JournalBS" class="tabcontent col-12 mx-2">
+                            <table id="JournalBSTable" class=" table table-borderless table-sm mb-0 pb-0">
+                                <thead>
+                                    <tr>
+                                        <th>
+                                            Product
+                                        </th>
+                                        <th>
+                                            Quantity
+                                        </th>
+                                        <th>
+                                            FOB
+                                        </th>
+                                        <th>
+                                            Price
+                                        </th>
+                                        <th>
+                                            Unit
+                                        </th>
+                                        <th>
+                                            Amount
+                                        </th>
+
+                                        <th style="width: 60px">
+                                            <button id="buttonAddDetailRow" type="button" class="btn btn btn-secondary visible" onclick="AddItem(this, 'JournalBSTable')">
+                                                Add
+                                            </button>
+                                        </th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    @for (int i = 0; i < Model.PoDetails.Count; i++)
+                                    {
+                                        <tr>
+                                            <td>
+
+                                                <select asp-for="@Model.PoDetails[i].ProductCode" asp-items="ViewBag.ProductList" class="form-control product-code-select"></select>
+                                            </td>
+                                            <td>
+                                                <input asp-for="@Model.PoDetails[i].Quantity" type="number" class="form-control product-quantity" />
+                                                <span asp-validation-for="@Model.PoDetails[i].Quantity" class="text-danger"></span>
+                                            </td>
+                                            <td>
+                                                <input asp-for="@Model.PoDetails[i].Fob" type="number" class="form-control" />
+                                                <span asp-validation-for="@Model.PoDetails[i].Fob" class="text-danger"></span>
+                                            </td>
+                                            <td>
+                                                <input asp-for="@Model.PoDetails[i].PrcInBaseCur" type="number" class="form-control unit-price" />
+                                                <span asp-validation-for="@Model.PoDetails[i].PrcInBaseCur" class="text-danger"></span>
+                                            </td>
+                                            @* <td>
+                                                <select asp-for="@Model.PoDetails[i].UnitName" class="form-control unit-name" asp-items="ViewBag.UnitList"></select>
+                                                <span asp-validation-for="@Model.PoDetails[i].UnitName" class="text-danger"></span>
+
+                                            </td> *@
+                                            <td>
+                                                <input asp-for="@Model.PoDetails[i].Total" type="number" class="form-control product-amount" />
+                                                <span asp-validation-for="@Model.PoDetails[i].Total" class="text-danger"></span>
+                                            </td>
+
+
+                                            <td style="width : 60px;">
+                                                <button id="btnremove-@i" type="button" class="btn btn-danger btn-sm visible" onclick="DeleteItem(this, 'JournalBSTable')">
+                                                    Delete
+                                                </button>
+                                            </td>
+                                        </tr>
+                                    }
+                                </tbody>
+                            </table>
+                        </div>
+
+
+
+
+
+                        <div class="form-group">
+                            <input type="submit" value="Delete" class="btn btn-primary" />
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="card-footer">
+            <a asp-action="Index">Back to List</a>
+        </div>
     </div>
-
-    <form id="CodeSbyAnizForm" asp-action="DeleteConfirmed">
-
-        <div class="col-12 btn-group">
-            <div class="row col-11 ml-2">
-                <div asp-validation-summary="ModelOnly" class="text-danger"></div>
-                
-
-                <div class="form-group col-2 ">
-                    <label asp-for="PoNumber" class="control-label">PO No:</label>
-                </div>
-                <div class="form-group col-3">
-                    <input asp-for="PoNumber" class="form-control form-control-plaintext" readonly />
-                </div>
-                <div class="form-group col-2">
-                </div>
-                <div class="form-group col-2">
-                    <label asp-for="SupplierId" class="control-label">Supplier:</label>
-                </div>
-                <div class="form-group col-3">
-                    <select asp-for="SupplierId" class="form-control form-control-plaintext" readonly asp-items="ViewBag.SupplierList"></select>
-                </div>
-                <div class="form-group col-2">
-                    <label asp-for="PoCurrencyId" class="control-label">Currency:</label>
-                </div>
-                <div class="form-group col-3">
-                    <select id="PoCurrencyId" asp-for="PoCurrencyId" class="form-control form-control-plaintext" readonly asp-items="ViewBag.CurrencyList" onchange="getExRate(this);"></select>
-                </div>
-                <div class="form-group col-2">
-                </div>
-                <div class="form-group col-2 ">
-                    <label asp-for="ExchangeRate" class="control-label">Ex Rate:</label>
-                </div>
-                <div class="form-group col-3 ">
-                    <input id="txtExchangeRate" asp-for="ExchangeRate" class="form-control form-control-plaintext" readonly />
-                    <span asp-validation-for="ExchangeRate" class="text-danger"></span>
-                </div>
-                <div class="form-group col-2">
-                    <label asp-for="QuotationNo" class="control-label">Quote No:</label>
-                </div>
-                <div class="form-group col-3">
-                    <input asp-for="QuotationNo" class="form-control form-control-plaintext" readonly />
-                    <span asp-validation-for="QuotationNo" class="text-danger"></span>
-                </div>
-                <div class="form-group col-2">
-                </div>
-                <div class="form-group col-2">
-                    <label asp-for="QuotationDate" class="control-label">Quote Date:</label>
-                </div>
-                @* <div class="form-group col-3">
-                    <input asp-for="QuotationDate" class="form-control form-control-plaintext" readonly />
-                </div> *@
-                <div class="form-group col-2">
-                    <label asp-for="TransTypeId" class="control-label">Trans Type:</label>
-                </div>
-                <div class="form-group col-3">
-                    <select asp-for="TransTypeId" class="form-control form-control-plaintext" readonly asp-items="ViewBag.TransTypeList"></select>
-                </div>
-
-                <div class="col-12 CodesDiv">
-                    <table id="GridTable" class="table table-borderless table-sm mb-0 pb-0 border GridTable">
-                        <thead>
-                            <tr>
-                                <th>Product Code</th>
-                                <th>
-                                    Description
-                                </th>
-                                <th>
-                                    Quantity
-                                </th>
-                                <th>
-                                    FOB
-                                </th>
-                                <th>
-                                    Price
-                                </th>
-                                <th>
-                                    Unit
-                                </th>
-                                <th>
-                                    Total (AED)
-                                </th>
-                                <th style="width:60px;">
-                                </th>
-                            </tr>
-                        </thead>
-
-                        <tbody id="CsDiv">
-                            @for (int i = 0; i < Model.PoDetails.Count; i++)
-                            {
-                                <tr>
-                                    <td>
-@*                                        <input asp-for="@Model.PoDetails[i].ProductCode" class="form-control form-control-plaintext" readonly />
-*@                                        <input asp-for="@Model.PoDetails[i].ProductCode" class="form-control form-control-plaintext" readonly />
-                                    </td>
-                                    <td>
-                                        <input asp-for="@Model.PoDetails[i].Description" class="form-control form-control-plaintext" readonly />
-                                    </td>
-                                    <td>
-                                        <input asp-for="@Model.PoDetails[i].Quantity" class="form-control form-control-plaintext QtyTotal" readonly />
-                                        <span asp-validation-for="@Model.PoDetails[i].Quantity" class="text-danger"></span>
-                                    </td>
-                                    <td>
-                                        <input asp-for="@Model.PoDetails[i].Fob" class="form-control form-control-plaintext FobTotal" readonly />
-                                        <span asp-validation-for="@Model.PoDetails[i].Fob" class="text-danger"></span>
-                                    </td>
-                                    <td>
-                                        <input asp-for="@Model.PoDetails[i].PrcInBaseCur" class="form-control form-control-plaintext PriceTotal" readonly />
-                                        <span asp-validation-for="@Model.PoDetails[i].PrcInBaseCur" class="text-danger"></span>
-                                    </td>
-                                    <td>
-                                        <input asp-for="@Model.PoDetails[i].UnitName" class="form-control form-control-plaintext" readonly />
-                                        <input type="hidden" asp-for="@Model.PoDetails[i].IsDeleted" />
-                                    </td>
-                                    <td>
-                                        <input asp-for="@Model.PoDetails[i].Total" class="form-control form-control-plaintext AmountTotal" readonly />
-                                    </td>
-                                    <td style="width:60px;">
-                                    </td>
-                                </tr>
-                            }
-                        </tbody>
-
-                    </table>
-
-                    <table class="table table-sm mb-0 pb-0 border">
-                        <thead>
-                            <tr>
-                                <th style="width:13%;">
-                                    Total
-                                </th>
-                                <th style="width:13%;">
-                                </th>
-                                <th style="width:13%;">
-                                    <input type="text" id="txtQtyTotal" class="form-control form-control-plaintext" value="" />
-                                </th>
-                                <th style="width:13%;">
-                                </th>
-                                <th style="width:13%;">
-                                </th>
-                                <th style="width:13%;">
-                                </th>
-                                <th style="width:13%;">
-                                    <input type="text" id="txtAmountTotal" class="form-control form-control-plaintext" value="" />
-                                </th>
-                                <th style="width:9%;">
-                                </th>
-                            </tr>
-                        </thead>
-                    </table>
-
-                </div>
-
-                <div class="form-group col-12">
-                </div>
-                <div class="form-group col-12">
-                </div>
-            </div>
-
-            <div class="form-group btn-group col-1">
-                <div class="form-group invisible">
-                    <select id="mySelect" class="form-control" size="5"
-                            style="visibility: hidden;" asp-items="ViewBag.ProductList">
-                    </select>
-                </div>
-                <div ID="HiddenDiv" style="visibility: hidden;">
-                    <input asp-for="PoDate" class="form-control" />
-                    <select asp-for="BaseCurrencyId" class="form-control" asp-items="ViewBag.BaseCurrencyList"></select>
-                    <input id="txtValue" class="form-control col-2 invisible" />
-                    <select id="dropdownExRate" class="form-control" size="1" style="visibility: hidden;" asp-items="ViewBag.ExchangeRate">
-                    </select>
-                    <select id="dropdownUnitNames" class="form-control" size="1" style="visibility: hidden;" asp-items="ViewBag.UnitNames">
-                    </select>
-                </div>
-            </div>
-        </div>
-        <div class="form-group btn-group col-11">
-            <div class="col-1"></div>
-            <div class="col-5">
-                <input type="submit" value="Delete" class="btn btn-danger btn-block" />
-            </div>
-            <div class="col-5">
-                <a class="btn btn-secondary btn-block" asp-action="index"
-                   asp-route-pg="@TempData.Peek("CurrentPage")">Back</a>
-            </div>
-            <div class="col-1"></div>
-        </div>
-
-    </form>
-
 </div>
 
-@section Scripts {
+@section scripts {
     @{
         await Html.RenderPartialAsync("_ValidationScriptsPartial");
     }
-
     <script>
-        CalcTotals();
+
+                // 1. Target the specific table element
+        const dynamicTable = document.getElementById('JournalBSTable');
+
+        if (dynamicTable) {
+
+            const itemRows = dynamicTable.querySelectorAll('tr');
+
+            itemRows.forEach(row => {
+                const priceInput = row.querySelector('.unit-price');
+                const quantityInput = row.querySelector('.product-quantity');
+                const amountDisplay = row.querySelector('.product-amount');
+
+                // Define the calculation function (same as before)
+                function calculateRowAmount() {
+                    const price = +priceInput.value || 0;
+                    const quantity = +quantityInput.value || 0;
+                    const amount = price * quantity;
+
+                    if (amountDisplay) {
+                        // Update based on element type (input or display element)
+                        if (amountDisplay.tagName === 'INPUT') {
+                            amountDisplay.value = amount.toFixed(2);
+                        } else {
+                            amountDisplay.textContent = amount.toFixed(2);
+                        }
+                    }
+                }
+
+                // Attach listeners
+                if (priceInput) {
+                    priceInput.addEventListener('input', calculateRowAmount);
+                }
+
+                if (quantityInput) {
+                    quantityInput.addEventListener('input', calculateRowAmount);
+                }
+            });
+        }
+
+
+
+         document.addEventListener('DOMContentLoaded', function() {
+
+         const selectElements = document.querySelectorAll('.product-code-select');
+
+
+        selectElements.forEach(selectElement => {
+
+
+            const selectedValue = selectElement.value;
+            const selectId = selectElement.id;
+
+            console.log(`Select box ID: ${selectId} changed to: ${selectedValue}`);
+
+            const row = selectElement.closest('tr');
+            if (row) {
+               updateProductDetails(selectedValue, row);
+
+               const product_amount = row.querySelector('.product-amount');
+               const unit_price = row.querySelector('.unit-price');
+               const quantity = row.querySelector('.product-quantity');
+
+               product_amount.value = unit_price.value * quantity.value;
+            }
+
+          });
+
+        });
+
+          var journalBS = document.getElementById("JournalBS");
+          journalBS.style.display = "block";
+
+          function openTab(event, tabName) {
+
+        var i, tabcontent, tablinks;
+
+
+        tabcontent = document.getElementsByClassName("tabcontent");
+        for (i = 0; i < tabcontent.length; i++) {
+          tabcontent[i].style.display = "none";
+        }
+
+
+        tablinks = document.getElementsByClassName("tablinks");
+        for (i = 0; i < tablinks.length; i++) {
+          tablinks[i].className = tablinks[i].className.replace(" active", "");
+        }
+
+
+        document.getElementById(tabName).style.display = "block";
+
+
+              event.className += " active";
+              console.log(event);
+
+          }
+          function AddItem(btn, tableName){
+              var table;
+              table = document.getElementById(tableName)
+              var rows = table.getElementsByTagName('tr')
+              var rowOuterHtml = rows[rows.length - 1].outerHTML
+
+              var lastRowIndex = rows.length - 2;
+              var nextRowIndex = eval(lastRowIndex) + 1
+
+              rowOuterHtml = rowOuterHtml.replaceAll('_' + lastRowIndex + '_', '_' + nextRowIndex + '_');
+              rowOuterHtml = rowOuterHtml.replaceAll('[' + lastRowIndex + ']', '[' + nextRowIndex + ']');
+              rowOuterHtml = rowOuterHtml.replaceAll('-' + lastRowIndex , '-' + nextRowIndex );
+
+              var newRow = table.insertRow();
+              newRow.innerHTML = rowOuterHtml;
+
+              var x = table.getElementsByTagName("INPUT");
+
+
+
+              for(var cnt = 0; cnt < x.length; cnt++){
+
+                  if(x[cnt].type == "text" && x[cnt].id.indexOf('_' + nextRowIndex + '_') > 0)
+                  x[cnt].value = ''
+                      else if (x[cnt].type == "number" && x[cnt].id.indexOf('_' + nextRowIndex + '_') > 0)
+                          x[cnt].value = 0.00;
+              }
+
+              RebindValidators()
+          }
+
+
+
+
+          function DeleteItem(btn, tableName) {
+
+              var table = document.getElementById(tableName);
+              var rows = table.getElementsByTagName('tr');
+
+              if(rows.length == 2){
+                  alert("This row cannot be deleted");
+                  return
+              }
+              $(btn).closest('tr').remove();
+          }
+
+          function RebindValidators () {
+
+              var $form = $('#MyForm');
+
+              $form.unbind();
+
+              $form.data("validator", null);
+
+              $.validator.unobtrusive.parse($form)
+
+              $form.validate($form.data("unobtrusiveValidation").options)
+          }
+
+
+          const selectElements = document.querySelectorAll('.product-code-select');
+
+
+        selectElements.forEach(selectElement => {
+          selectElement.addEventListener('change', function() {
+
+            const selectedValue = this.value;
+            const selectId = this.id;
+
+            console.log(`Select box ID: ${selectId} changed to: ${selectedValue}`);
+
+            const row = this.closest('tr');
+            if (row) {
+               updateProductDetails(selectedValue, row);
+            }
+          });
+        });
+
+
+        async function updateProductDetails(productCode, rowElement) {
+            if (!productCode) {
+                console.log("No product code selected. Skipping API call.");
+                return;
+            }
+
+            const apiUrl = `https://localhost:7053/product/${productCode}`;
+
+            // Optional: Add a visual loading indicator to the row/page
+            // rowElement.classList.add('loading');
+
+            try {
+                const response = await fetch(apiUrl, {
+                    method: 'GET',
+                    headers: {
+                        'Content-Type': 'application/json'
+
+                    }
+                });
+
+                if (!response.ok) {
+                    throw new Error(`HTTP error! status: ${response.status}`);
+                }
+
+                const data = await response.json();
+
+
+                const unitPriceInput = rowElement.querySelector('.unit-price');
+                if (unitPriceInput) {
+                     unitPriceInput.value = data.price;
+                }
+
+                const unitSelect = rowElement.querySelector('.unit-name');
+
+
+
+                if (unitSelect && data.unitId) {
+                   unitSelect.value = data.unitId;
+                   console.log(unitSelect)
+                }
+
+            } catch (error) {
+                console.error('Error making API call:', error);
+                alert('Failed to load product details. Check the console for more info.');
+            } finally {
+                // Optional: Remove the visual loading indicator
+                // rowElement.classList.remove('loading');
+            }
+        }
+
+
+
     </script>
 }

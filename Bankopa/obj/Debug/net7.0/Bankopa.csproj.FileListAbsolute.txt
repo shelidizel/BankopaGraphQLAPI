@@ -1712,3 +1712,4 @@ C:\Users\HP\source\repos\BankopaGraphQLAPI\Bankopa\obj\Debug\net7.0\refint\Banko
 C:\Users\HP\source\repos\BankopaGraphQLAPI\Bankopa\obj\Debug\net7.0\Bankopa.pdb
 C:\Users\HP\source\repos\BankopaGraphQLAPI\Bankopa\obj\Debug\net7.0\Bankopa.genruntimeconfig.cache
 C:\Users\HP\source\repos\BankopaGraphQLAPI\Bankopa\obj\Debug\net7.0\ref\Bankopa.dll
+C:\Users\HP\source\repos\BankopaGraphQLAPI\Bankopa\obj\Debug\net7.0\Bankopa.sourcelink.json
